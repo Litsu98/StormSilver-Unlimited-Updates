@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.6",
-  "released_at": "2026-12-09T19:54:34Z",
-  "title": "Storm Silver Unlimited · v1.0.6",
-  "notes": "• El cuadro de diálogo mantiene su posición al hablar y elegir respuestas.\n• Las exclamaciones siguen al personaje que las muestra.",
-  "engine_sha256": "a66c78f5a22b19683d698cb089f3956779cb4d8daf71b88a014075fdb87e23a4",
+  "version": "1.0.7",
+  "released_at": "2026-12-09T20:05:21Z",
+  "title": "Storm Silver Unlimited · v1.0.7",
+  "notes": "Las letras del diálogo mantienen su posición mientras aparece el texto y al terminar de escribirse.",
+  "engine_sha256": "3f0e64abb654ae4001637f4daa621e1e76b813e60d0cfccdf089ba7ae0449d3d",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.6.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.6.zip",
-    "sha256": "d942fa103ac5e13d8b0945650a0941d90e81661bd812dcd8812ff1df8aec6db9",
-    "size": 8057279
+    "filename": "StormSilver-Unlimited-Update-1.0.7.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.7.zip",
+    "sha256": "2c78dfe2d5b734e7eec8ec0ab462ef4cbc4e0a3cc0189123adffe029f60e9fb7",
+    "size": 8057023
   }
 }
