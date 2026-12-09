@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.11",
-  "released_at": "2026-12-09T21:19:21Z",
-  "title": "Storm Silver Unlimited · v1.0.11",
-  "notes": "Modo Random: los regalos de los NPC conservan el objeto y la cantidad originales.\nCada MT conserva su número y la mochila muestra el movimiento asignado a la semilla.",
-  "engine_sha256": "4ea6195c902a92806c4c6520d52d21a4e0fa32349f707443dec3ee8b175a6f30",
+  "version": "1.0.12",
+  "released_at": "2026-12-09T21:30:48Z",
+  "title": "Storm Silver Unlimited · v1.0.12",
+  "notes": "Partida nueva pide confirmación antes de borrar el guardado anterior. Cancelar queda seleccionado por defecto. Si confirmas, la nueva partida se puede guardar.",
+  "engine_sha256": "931ed3f27e63361b964be511fe148ae080b4806991fc99f3fd4cbb01a8a70802",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.11.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.11.zip",
-    "sha256": "f3ba23d7a2a2c2e2a9673233c3450aa1a6946eedefbc6f5c8aa2678e41403cf1",
-    "size": 8061223
+    "filename": "StormSilver-Unlimited-Update-1.0.12.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.12.zip",
+    "sha256": "528f01e8281d6caf322e105aec680d596dca3fe02d31c0a818f00463db18ba4b",
+    "size": 8063458
   }
 }
