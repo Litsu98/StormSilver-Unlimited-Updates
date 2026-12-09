@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.1",
-  "released_at": "2026-12-09T15:13:36Z",
-  "title": "Storm Silver Unlimited · v1.0.1",
-  "notes": "• Corregido el parpadeo de la interfaz antigua al confirmar el nombre.\n• Rojo (Monte Plateado) ajustado a Nv. 100.\n• Bloqueados legendarios mayores (>600 BST) en salvajes, regalos, starters e intercambios.\n• Movimientos de curación limitados a un máximo de 5 PP.\n• Combates PvP online normalizados a 31 IVs y 85 EVs en todas las stats.\n• Reporte automático de muertes Nuzlocke al canal #cementerio de Discord.",
-  "engine_sha256": "404ba54d7cf1fb75d4eaa7124c45336d9833e7021752503929d5f577c335c67c",
+  "version": "1.0.2",
+  "released_at": "2026-12-09T17:43:03Z",
+  "title": "Storm Silver Unlimited · v1.0.2",
+  "notes": "• Nuevos controles por defecto: ESPACIO para Aceptar (A) y ESC para Volver/Correr (B) (X y Z siguen funcionando como secundarios).\n• Menú de opciones/controles de PC movido a F10 para que ESC actúe como B sin conflictos.\n• Actualizada la pantalla de controles al iniciar partida con ESPACIO y ESC.\n• Incluye todos los cambios de v1.0.1 (fix pantalla de nombre, Rojo Nv. 100, legendarios >600 BST bloqueados, curaciones máx. 5 PP, PvP 31 IVs / 85 EVs, cementerio automático).",
+  "engine_sha256": "5d2f6ca09c5ddc55e3561381bc0a3c74aa881ef0ed9fac9ddfbbb28417263bac",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.1.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.1.zip",
-    "sha256": "4ca93492238ef07e611f8cbc159eb9c68f1115221a169351649a9e037a38edbe",
-    "size": 7970407
+    "filename": "StormSilver-Unlimited-Update-1.0.2.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.2.zip",
+    "sha256": "482051a16dd7af25db96a4c02ec110b0dc1e8f3d6ffea0d1342b14fcc4a7bdb1",
+    "size": 8032495
   }
 }
