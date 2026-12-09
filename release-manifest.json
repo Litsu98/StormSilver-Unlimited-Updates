@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.2",
-  "released_at": "2026-12-09T17:43:03Z",
-  "title": "Storm Silver Unlimited · v1.0.2",
-  "notes": "• Nuevos controles por defecto: ESPACIO para Aceptar (A) y ESC para Volver/Correr (B) (X y Z siguen funcionando como secundarios).\n• Menú de opciones/controles de PC movido a F10 para que ESC actúe como B sin conflictos.\n• Actualizada la pantalla de controles al iniciar partida con ESPACIO y ESC.\n• Incluye todos los cambios de v1.0.1 (fix pantalla de nombre, Rojo Nv. 100, legendarios >600 BST bloqueados, curaciones máx. 5 PP, PvP 31 IVs / 85 EVs, cementerio automático).",
-  "engine_sha256": "5d2f6ca09c5ddc55e3561381bc0a3c74aa881ef0ed9fac9ddfbbb28417263bac",
+  "version": "1.0.3",
+  "released_at": "2026-12-09T19:03:16Z",
+  "title": "Storm Silver Unlimited · v1.0.3",
+  "notes": "• Corregido cierre inmediato al iniciar el juego en v1.0.2.\n• Nuevos controles por defecto: ESPACIO para Aceptar (A), ESC para Volver/Correr (B), F10 para menú de PC (X y Z siguen activos como secundarios).\n• Pantalla de controles al inicio actualizada con ESPACIO y ESC.\n• Incluye todos los cambios de v1.0.1 (fix pantalla de nombre, Rojo Nv. 100, legendarios >600 BST bloqueados, curaciones máx. 5 PP, PvP 31 IVs / 85 EVs, cementerio automático).",
+  "engine_sha256": "af7e92ef56e8ddf51362cf65544ddf381b6e0d58d80a95679abd27887753d1a4",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.2.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.2.zip",
-    "sha256": "482051a16dd7af25db96a4c02ec110b0dc1e8f3d6ffea0d1342b14fcc4a7bdb1",
-    "size": 8032495
+    "filename": "StormSilver-Unlimited-Update-1.0.3.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.3.zip",
+    "sha256": "48877dcc2bbf4db8592fa49f9063ce0881b4e9e7014a0484ea802893f8115523",
+    "size": 6764026
   }
 }
