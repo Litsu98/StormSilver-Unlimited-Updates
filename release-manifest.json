@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.5",
-  "released_at": "2026-12-09T19:18:27Z",
-  "title": "Storm Silver Unlimited · v1.0.5",
-  "notes": "• Velocidad de cámara rápida (Tab) ajustada a x2 por defecto.\n• Incluye todos los cambios anteriores (fix clics fantasma en el mapa, controles Espacio/Esc/F10, pantalla de controles actualizada, fix pantalla de nombre, Rojo Nv. 100, legendarios >600 BST bloqueados, curaciones máx. 5 PP, PvP 31 IVs / 85 EVs, cementerio automático).",
-  "engine_sha256": "a6e2fd6ffec9202db63a5058080d6e0944f60c2fc7b925645d99d3b2d6ec903c",
+  "version": "1.0.6",
+  "released_at": "2026-12-09T19:54:34Z",
+  "title": "Storm Silver Unlimited · v1.0.6",
+  "notes": "• El cuadro de diálogo mantiene su posición al hablar y elegir respuestas.\n• Las exclamaciones siguen al personaje que las muestra.",
+  "engine_sha256": "a66c78f5a22b19683d698cb089f3956779cb4d8daf71b88a014075fdb87e23a4",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.5.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.5.zip",
-    "sha256": "355b639417b8068f88d348403101f8a4f9eb3b1bb1e09c746211ab732648ad22",
-    "size": 6764041
+    "filename": "StormSilver-Unlimited-Update-1.0.6.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.6.zip",
+    "sha256": "d942fa103ac5e13d8b0945650a0941d90e81661bd812dcd8812ff1df8aec6db9",
+    "size": 8057279
   }
 }
