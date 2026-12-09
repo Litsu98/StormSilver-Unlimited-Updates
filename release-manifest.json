@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.9",
-  "released_at": "2026-12-09T20:35:28Z",
-  "title": "Storm Silver Unlimited · v1.0.9",
-  "notes": "El ayudante de Elm indica el nombre y la cantidad del regalo, también en Random.\nMochila: izquierda y derecha cambian de bolsillo. Arriba y abajo recorren los objetos.",
-  "engine_sha256": "3d0b3cf79a429d83261809b19fa6c7cbdd7c853425e973b44cf34484bcc7eb06",
+  "version": "1.0.10",
+  "released_at": "2026-12-09T21:04:31Z",
+  "title": "Storm Silver Unlimited · v1.0.10",
+  "notes": "Los menús de diálogo muestran las opciones Sí y No con texto más grande y zonas de clic ampliadas.",
+  "engine_sha256": "15467a6e5e27fed8ad22e371f7411fc8cf6c624d27547495fce77e539261d940",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.9.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.9.zip",
-    "sha256": "e250edf5e68d1ceb69a189e9cdc63175de9492830d4cd90a30b278b954bf571d",
-    "size": 8058657
+    "filename": "StormSilver-Unlimited-Update-1.0.10.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.10.zip",
+    "sha256": "8efbc9c10e10a4f7babd578c4b1e90be48eda777d1625d482c0432341e4847ad",
+    "size": 8060037
   }
 }
