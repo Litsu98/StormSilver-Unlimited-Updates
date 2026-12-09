@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.8",
-  "released_at": "2026-12-09T20:13:43Z",
-  "title": "Storm Silver Unlimited · v1.0.8",
-  "notes": "Al pulsar Continuar, el menú moderno se mantiene visible durante la transición a la partida.",
-  "engine_sha256": "6240f132168eee580a8e4d44c1287cf985756340ecbd03c1ad1f76ed7dcbf3ab",
+  "version": "1.0.9",
+  "released_at": "2026-12-09T20:35:28Z",
+  "title": "Storm Silver Unlimited · v1.0.9",
+  "notes": "El ayudante de Elm indica el nombre y la cantidad del regalo, también en Random.\nMochila: izquierda y derecha cambian de bolsillo. Arriba y abajo recorren los objetos.",
+  "engine_sha256": "3d0b3cf79a429d83261809b19fa6c7cbdd7c853425e973b44cf34484bcc7eb06",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.8.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.8.zip",
-    "sha256": "54618cd2c946444f38b374889de1448e48de54979c1a52ae9eb494e65fed010b",
-    "size": 8057301
+    "filename": "StormSilver-Unlimited-Update-1.0.9.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.9.zip",
+    "sha256": "e250edf5e68d1ceb69a189e9cdc63175de9492830d4cd90a30b278b954bf571d",
+    "size": 8058657
   }
 }
