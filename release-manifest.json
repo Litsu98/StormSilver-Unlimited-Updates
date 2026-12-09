@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.0",
-  "released_at": "2026-12-04T19:41:55Z",
-  "title": "Storm Silver Unlimited · v1.0.0",
-  "notes": "Lanzamiento inicial de Storm Silver Unlimited (PC nativa 1080p, motor optimizado, interfaz actualizada de ficha de entrenador y menú de inicio, y guardado con sello anti-rollback externo).",
-  "engine_sha256": "752185163b070f106eff21a410fbbd9fc75504c108e2495e7f1d68683084b28d",
+  "version": "1.0.1",
+  "released_at": "2026-12-09T15:13:36Z",
+  "title": "Storm Silver Unlimited · v1.0.1",
+  "notes": "• Corregido el parpadeo de la interfaz antigua al confirmar el nombre.\n• Rojo (Monte Plateado) ajustado a Nv. 100.\n• Bloqueados legendarios mayores (>600 BST) en salvajes, regalos, starters e intercambios.\n• Movimientos de curación limitados a un máximo de 5 PP.\n• Combates PvP online normalizados a 31 IVs y 85 EVs en todas las stats.\n• Reporte automático de muertes Nuzlocke al canal #cementerio de Discord.",
+  "engine_sha256": "404ba54d7cf1fb75d4eaa7124c45336d9833e7021752503929d5f577c335c67c",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.0.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.0.zip",
-    "sha256": "dcc60e4ec5e2f7cf2bddb7213de4758e46de24725a17a5559d957882b756725a",
-    "size": 16464878
+    "filename": "StormSilver-Unlimited-Update-1.0.1.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.1.zip",
+    "sha256": "4ca93492238ef07e611f8cbc159eb9c68f1115221a169351649a9e037a38edbe",
+    "size": 7970407
   }
 }
