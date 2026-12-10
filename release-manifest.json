@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.29",
-  "released_at": "2026-12-10T19:14:30Z",
-  "title": "Storm Silver Unlimited 1.0.29",
-  "notes": "Corrección de las texturas en habitaciones y pueblos. Si la portada se cierra por un error de acceso a memoria, el launcher abre directamente el menú de Continuar.",
-  "engine_sha256": "727aa9d7097b5335f248492d57dedd99dea94ef3817e546dbaada299fc1fd11d",
+  "version": "1.0.30",
+  "released_at": "2026-12-10T20:06:56Z",
+  "title": "Storm Silver Unlimited 1.0.30",
+  "notes": "Corrección de cierres en Windows al gestionar memoria. Carteles centrados y reparación del motor para autoguardados de la 1.0.29.",
+  "engine_sha256": "829086ea477268751f247197b671fcb7fbc7216f1af644c8009505212fccf499",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.29.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.29.zip",
-    "size": 20021397,
-    "sha256": "11845c8a5eb02c901d102536e5e24cf42c16b0a71e5eb1076d6d75f2e2ddf37d"
+    "filename": "StormSilver-Unlimited-Update-1.0.30.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.30.zip",
+    "size": 28345475,
+    "sha256": "44494b3de7c66f94008f7ee751b672075bfa73a5ea81e9cc6890ba9e49a6a5a4"
   }
 }
