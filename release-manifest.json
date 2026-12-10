@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.24",
-  "released_at": "2026-12-10T15:36:06Z",
-  "title": "Storm Silver Unlimited 1.0.24",
-  "notes": "Movimiento más fluido. La web registra los jefes derrotados y distingue las capturas de las oportunidades agotadas.",
+  "version": "1.0.25",
+  "released_at": "2026-12-10T16:25:42Z",
+  "title": "Storm Silver Unlimited 1.0.25",
+  "notes": "Tiendas: saludo y opciones en una sola pantalla. El mostrador avisa cuándo se desbloquean las Poké Balls. Los diálogos con NPC usan menos tiempo de renderizado. Desde la cuarta medalla pueden aparecer salvajes de cualquier BST, salvo los legendarios mayores.",
   "engine_sha256": "a3437618e9f931d09a05ccfdeeace137074c5e0d3405190e42b3a4c76855fb3b",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.24.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.24.zip",
-    "sha256": "f11c411007c9bbb9579148754a112d0d2ae1fbef73ef9a544dfeed1bfa5cfcd2",
-    "size": 20706271
+    "filename": "StormSilver-Unlimited-Update-1.0.25.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.25.zip",
+    "sha256": "4179983bf6febb854ec25e362068e436c737ec1714c54823fd57e68ba549d995",
+    "size": 20713951
   }
 }
