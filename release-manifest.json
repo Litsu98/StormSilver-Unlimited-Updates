@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.19",
-  "released_at": "2026-12-10T11:47:14Z",
-  "title": "Storm Silver Unlimited 1.0.19",
-  "notes": "Los ataques usan la letra de los nombres de los Pokémon. El tipo y los PP se leen en grande, con iconos de tipo a todo color.",
-  "engine_sha256": "889cc4b6ab683491d9dc325e180370d7c8c70cac2c33f9bcbaa88856ad8ba60c",
+  "version": "1.0.20",
+  "released_at": "2026-12-10T11:58:32Z",
+  "title": "Storm Silver Unlimited 1.0.20",
+  "notes": "Espacio también sirve como A para confirmar y avanzar los diálogos. Esc sirve como B para cancelar y volver atrás.",
+  "engine_sha256": "372a52ae7d33370e022e2e1e69754a39619a584a727bd0ece459637fdc43927f",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.19.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.19.zip",
-    "sha256": "42c7c345686e9c1c0737ea16a59b6fcfc3bb3f020148cdd0861d9b0fce965b5d",
-    "size": 8397522
+    "filename": "StormSilver-Unlimited-Update-1.0.20.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.20.zip",
+    "sha256": "d37c66ed30e0b778be257c24fa0e143d0985f51d4d8a955ccc57476a7c1fd4ee",
+    "size": 8396131
   }
 }
