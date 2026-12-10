@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.22",
-  "released_at": "2026-12-10T13:00:44Z",
-  "title": "Storm Silver Unlimited 1.0.22",
-  "notes": "Datos y Movimientos del equipo usan la ficha panorámica en combate. La vuelta al campo conserva el HUD y la mochila responde a la primera flecha o a Esc.",
-  "engine_sha256": "b8641296222ac3d702e3cfd910587065cd7e7c46607fdf4524a3016099e27400",
+  "version": "1.0.23",
+  "released_at": "2026-12-10T14:08:53Z",
+  "title": "Storm Silver Unlimited 1.0.23",
+  "notes": "Continuar recupera automáticamente la posición o el combate al cerrar el juego en este equipo.",
+  "engine_sha256": "e7db5f712a044b88c3bd64d1823a0ae1d555cdfc8feb51d7b35af24a9246b63a",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.22.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.22.zip",
-    "sha256": "4ce35e59f1b40c6cd7f5fa046afd6ffd271adc4e63bc36d8ae254809bdea8b20",
-    "size": 8386633
+    "filename": "StormSilver-Unlimited-Update-1.0.23.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.23.zip",
+    "sha256": "4e314646ecaa839cb63f517a1749563a066b0f08873977edf48fc525d2e16626",
+    "size": 20687918
   }
 }
