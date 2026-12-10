@@ -1,0 +1,36 @@
+name: Windows player compatibility
+on:
+  push:
+    branches: ['qa/compatibilidad-windows-*']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  player:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-2022
+            driver: llvmpipe
+          - os: windows-2025
+            driver: warp
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /qa/
+            /release-manifest.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the updater embedded in the player launcher
+        run: python -m pip install --disable-pip-version-check pyinstaller==6.20.0
+      - name: Install, update and play on a clean Windows image
+        env:
+          PYTHONUTF8: '1'
+        run: python qa/windows_player.py ${{ matrix.driver }}

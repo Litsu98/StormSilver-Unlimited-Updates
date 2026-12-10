@@ -1,0 +1,135 @@
+"""Exercise only public player files in a disposable Windows runner."""
+import hashlib
+import json
+import marshal
+import os
+from pathlib import Path
+import platform
+import shutil
+import subprocess
+import sys
+import time
+import types
+import urllib.request
+
+from PyInstaller.archive.readers import CArchiveReader
+
+work = Path(os.environ["RUNNER_TEMP"]) / "storm-player-audit"
+work.mkdir()
+install = work / "Storm Silver"
+driver = sys.argv[1]
+manifest = json.loads(Path("release-manifest.json").read_bytes())
+raw = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{os.environ['GITHUB_SHA']}"
+
+def download(url, dest, expected):
+    for attempt in range(3):
+        try:
+            request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"})
+            with urllib.request.urlopen(request, timeout=90) as stream, dest.open("wb") as target:
+                shutil.copyfileobj(stream, target, 1024 * 1024)
+            break
+        except OSError:
+            if attempt == 2:
+                raise
+            time.sleep(3)
+    with dest.open("rb") as f:
+        assert hashlib.file_digest(f, "sha256").hexdigest() == expected, dest.name
+
+def module(archive, name):
+    result = types.ModuleType(name)
+    result.__file__ = str(install / "StormSilverUnlimited.exe")
+    sys.modules[name] = result
+    exec(archive.open_embedded_archive("PYZ.pyz").extract(name), result.__dict__)
+    return result
+
+print(platform.platform(), os.environ.get("ImageVersion"), driver, flush=True)
+setup = work / "setup.exe"
+download("https://navioaleix.pro/stormsilver-auth/downloads/StormSilver-Unlimited-Setup.exe", setup,
+         "016fb4cfdaf6805e56716fe5babb4b1800fb624eedb6e00db9a29b1e39c97d13")
+subprocess.run([setup, "/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART", "/SP-", "/NOICONS",
+                "/TASKS=", "/DIR=" + str(install)], check=True, timeout=600)
+archive = CArchiveReader(str(install / "StormSilverUnlimited.exe"))
+updater = module(archive, "updater")
+old = updater.load_local_version(install)["version"]
+public = updater.fetch_latest_release(install)
+assert updater.is_newer(public.version, old) or public.version == old
+if public.version != old:
+    updater.apply_update(install, install/"tools", public, None)
+print("Public installer / launcher channel", old, public.version, flush=True)
+version = manifest["version"]
+if updater.is_newer(version, public.version):
+    pinned = dict(manifest, package=dict(manifest["package"], url=raw+"/"+manifest["package"]["filename"]))
+    candidate = updater._parse_manifest(json.dumps(pinned).encode(), raw+"/release-manifest.json")
+    updater.apply_update(install, install/"tools", candidate, None)
+assert updater.load_local_version(install)["version"] == version
+player = work / "Entrenadora Núñez 山田"
+player.mkdir()
+seed = player / "seed"
+meta = work / "metadata"
+meta.mkdir()
+(meta / "rand_meta.json").write_bytes(archive.extract(next(k for k in archive.toc if k.endswith("rand_meta.json"))))
+module(archive, "full_randomizer")._prepare_account_seed(install, meta, seed, "ace1de230000cafe", None)
+assert (seed / "rules.bin").stat().st_size > 100_000
+engine = install / "bin/tournament-engine.exe"
+mesa = work / "mesa.7z"
+download("https://github.com/pal1000/mesa-dist-win/releases/download/26.3.1/mesa3d-26.3.1-release-msvc.7z",
+         mesa, "64e84cf13d67dd354640bf443ed0445e6a83afd06a5729f0750b3744d633b3f1")
+subprocess.run(["tar", "-xf", str(mesa), "x64/opengl32.dll", "x64/libgallium_wgl.dll", "x64/dxil.dll"],
+               cwd=work, check=True, timeout=120)
+env = dict(os.environ, APPDATA=str(player), LOCALAPPDATA=str(player), SDL_VIDEO_DRIVER="windows")
+settings = dict(UI="rml", RENDERER="native", NATIVE_THREAD=0, NATIVE_3D_CONTEXT="caller", RENDER2D="gpu",
+                PRESENTATION="widescreen", WINDOW_SIZE="640x360", FULLSCREEN="off", HIDDEN=1, NATIVE_FIELD=1,
+                NATIVE_REFRESH_HZ=60, INTERPOLATION="on", R2D_EXACT_CACHE=1, RTC_FIXED_UNIX=946756800,
+                STORM_EXPERIMENTAL=1, STORM_LEVELCAP_EXPERIMENTAL=1, STORM_STORY_LEVELCAP=1,
+                TOURNAMENT_SESSION=1, TOURNAMENT_MANUAL_SAVE=1, FIRST_START_MENU=1, QA_SETTINGS_ISOLATED=1,
+                DETERMINISTIC=1, DATA=seed/"data", RANDOMIZER=seed/"rules.bin", SAVE=player/"game.sav",
+                UI_ASSETS=install/"ui/assets", UI_DOCUMENTS=install/"ui/documents", START_TRACE=1, GL_CHECK=1,
+                AUTOPRESS="180-185:a,520-524:a,780-784:a", ONLINE_SERVER="")
+env.update({"SOULSILVER_"+key: str(value) for key,value in settings.items()})
+def game(label, overrides):
+    log = work/(label+".log")
+    with log.open("wb") as stream:
+        result = subprocess.run([engine], env=dict(env, **overrides), cwd=player, stdout=stream,
+                                stderr=subprocess.STDOUT, timeout=540)
+    lines = log.read_text(encoding="utf-8", errors="replace")
+    for line in lines.splitlines():
+        if any(s in line for s in ("graphics adapter", "pc: GL ", "is required", "init failed", "pc oak:", "offline audio clock", "vblank limit", "compatibility, CPU raster")):
+            print(label, line, flush=True)
+    return result.returncode, lines
+code, text = game("system", {"SOULSILVER_FRAMES":"90", "SDL_AUDIO_DRIVER":"dummy"})
+assert code == 0 and "vblank limit 90" in text or (code == 1 and "OpenGL 3.3 is required" in text), text[-1600:]
+pics = work/"pictures"
+pics.mkdir()
+software = dict(SDL_OPENGL_LIBRARY=str(work/"x64/opengl32.dll"), PATH=str(work/"x64")+os.pathsep+env["PATH"],
+                GALLIUM_DRIVER="llvmpipe" if driver=="llvmpipe" else "d3d12", LIBGL_ALWAYS_SOFTWARE="1",
+                SDL_AUDIO_DRIVER="audit-missing-audio", SOULSILVER_FRAMES="1100", SOULSILVER_UI_VIDEO_DIR=str(pics),
+                SOULSILVER_UI_VIDEO_START="800", SOULSILVER_UI_VIDEO_END="1040", SOULSILVER_UI_VIDEO_STRIDE="240")
+code, text = game("fresh", software)
+assert code == 0 and all(s in text for s in ("pc oak:", "offline audio clock", "vblank limit 1100")), text[-1600:]
+expected = "llvmpipe" if driver == "llvmpipe" else "D3D12 (Microsoft"
+assert any("graphics adapter" in line and expected in line for line in text.splitlines())
+frames=sorted(pics.glob("*.ppm"))
+assert len(frames)==2
+for f in frames:
+    with f.open("rb") as src:
+        assert src.readline().strip()==b"P6"
+        w,h=map(int,src.readline().split())
+        assert src.readline().strip()==b"255"
+        pixels=src.read()
+        assert len(pixels)==3*w*h and len(set(pixels[::97]))>60, f.name
+supervisor=types.ModuleType("audit_supervisor")
+supervisor.__file__=str(install/"bin/pokesoulsilver.exe")
+# Reading only this dependency-free function avoids starting account or network services.
+script=marshal.loads(CArchiveReader(supervisor.__file__).extract("tournament_launcher"))
+checked=next(c for c in script.co_consts if isinstance(c, types.CodeType) and c.co_name=="checked_exit")
+checked_exit=types.FunctionType(checked,{"Path":Path})
+code,text=game("no-gl",dict(SDL_AUDIO_DRIVER="dummy",SOULSILVER_FRONTEND_NOGL="1",SOULSILVER_FRAMES="90"))
+assert code==1 and "OpenGL 3.3 is required" in text
+(work/"ultimo-fallo.log").write_text("Storm Silver | menu | 0x00000001\n"+text,encoding="utf-8")
+try:
+    checked_exit(code,work)
+except RuntimeError as err:
+    assert "OpenGL 3.3" in str(err)
+else:
+    raise AssertionError("Missing graphics capability was not reported")
+print("PASS",version,platform.release(),driver,"new randomized profile, rendered opening, missing audio and OpenGL diagnosis")
