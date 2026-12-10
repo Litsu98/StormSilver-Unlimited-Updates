@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.28",
-  "released_at": "2026-12-10T18:30:10Z",
-  "title": "Storm Silver Unlimited 1.0.28",
-  "notes": "Nueva partida abre la introducción del profesor Oak desde un perfil vacío. El juego conserva el volumen y el silencio del mezclador de Windows. La cámara rápida funciona a ×2.",
-  "engine_sha256": "35c4c397c8affbaef94113b91bfcb78d1def11b3c5900ee4880486854112ae46",
+  "version": "1.0.29",
+  "released_at": "2026-12-10T19:14:30Z",
+  "title": "Storm Silver Unlimited 1.0.29",
+  "notes": "Corrección de las texturas en habitaciones y pueblos. Si la portada se cierra por un error de acceso a memoria, el launcher abre directamente el menú de Continuar.",
+  "engine_sha256": "727aa9d7097b5335f248492d57dedd99dea94ef3817e546dbaada299fc1fd11d",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.28.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.28.zip",
-    "size": 20040195,
-    "sha256": "4e087042f301c886e7430c52a8051d9ef1ab9b6f05dd0ed3193493c10a9419ba"
+    "filename": "StormSilver-Unlimited-Update-1.0.29.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.29.zip",
+    "size": 20021397,
+    "sha256": "11845c8a5eb02c901d102536e5e24cf42c16b0a71e5eb1076d6d75f2e2ddf37d"
   }
 }
