@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.20",
-  "released_at": "2026-12-10T11:58:32Z",
-  "title": "Storm Silver Unlimited 1.0.20",
-  "notes": "Espacio también sirve como A para confirmar y avanzar los diálogos. Esc sirve como B para cancelar y volver atrás.",
-  "engine_sha256": "372a52ae7d33370e022e2e1e69754a39619a584a727bd0ece459637fdc43927f",
+  "version": "1.0.21",
+  "released_at": "2026-12-10T12:20:35Z",
+  "title": "Storm Silver Unlimited 1.0.21",
+  "notes": "El menú de combate aparece a la derecha y responde a la primera flecha. Se corrigen las acciones del equipo, las casillas de ataque vacías y los sprites al salir de la mochila.",
+  "engine_sha256": "2c147d03d0ba75ee1b81b4b477f14a898a68c85470a7434ada8ab60637953ba9",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.20.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.20.zip",
-    "sha256": "d37c66ed30e0b778be257c24fa0e143d0985f51d4d8a955ccc57476a7c1fd4ee",
-    "size": 8396131
+    "filename": "StormSilver-Unlimited-Update-1.0.21.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.21.zip",
+    "sha256": "29c066ad07fd2116ca14fc205e05e5dc59c94df67465c1bba1249ec8f993eb8a",
+    "size": 8396145
   }
 }
