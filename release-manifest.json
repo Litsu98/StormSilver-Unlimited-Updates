@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.17",
-  "released_at": "2026-12-10T11:14:46Z",
-  "title": "Storm Silver Unlimited 1.0.17",
-  "notes": "Portada directa de Lugia, nuevo menú de ataques con tipos, curación animada de Terreno de Hierba, corrección de la Pokédex Nacional y encuentros Random iniciales escalados.",
+  "version": "1.0.18",
+  "released_at": "2026-12-10T11:32:51Z",
+  "title": "Storm Silver Unlimited 1.0.18",
+  "notes": "Selector de ataques en el lateral derecho, alineado con los PS. El tipo y los PP de cada movimiento quedan a la vista.",
   "engine_sha256": "889cc4b6ab683491d9dc325e180370d7c8c70cac2c33f9bcbaa88856ad8ba60c",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.17.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.17.zip",
-    "sha256": "5b541720283136d1275216738b3ae00c8391b47d2d7f0bfc7155a7a12e327ff9",
-    "size": 8372665
+    "filename": "StormSilver-Unlimited-Update-1.0.18.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.18.zip",
+    "sha256": "36b1a8b9a7da374ed499f188f81d49616ed567ec6b9ad64a86a1cb8f151c8810",
+    "size": 8373190
   }
 }
