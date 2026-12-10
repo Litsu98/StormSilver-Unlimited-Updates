@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.21",
-  "released_at": "2026-12-10T12:20:35Z",
-  "title": "Storm Silver Unlimited 1.0.21",
-  "notes": "El menú de combate aparece a la derecha y responde a la primera flecha. Se corrigen las acciones del equipo, las casillas de ataque vacías y los sprites al salir de la mochila.",
-  "engine_sha256": "2c147d03d0ba75ee1b81b4b477f14a898a68c85470a7434ada8ab60637953ba9",
+  "version": "1.0.22",
+  "released_at": "2026-12-10T13:00:44Z",
+  "title": "Storm Silver Unlimited 1.0.22",
+  "notes": "Datos y Movimientos del equipo usan la ficha panorámica en combate. La vuelta al campo conserva el HUD y la mochila responde a la primera flecha o a Esc.",
+  "engine_sha256": "b8641296222ac3d702e3cfd910587065cd7e7c46607fdf4524a3016099e27400",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.21.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.21.zip",
-    "sha256": "29c066ad07fd2116ca14fc205e05e5dc59c94df67465c1bba1249ec8f993eb8a",
-    "size": 8396145
+    "filename": "StormSilver-Unlimited-Update-1.0.22.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.22.zip",
+    "sha256": "4ce35e59f1b40c6cd7f5fa046afd6ffd271adc4e63bc36d8ae254809bdea8b20",
+    "size": 8386633
   }
 }

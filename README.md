@@ -1,9 +1,11 @@
 # Storm Silver Unlimited
 
-La versión para Windows es **1.0.21**.
+La versión para Windows es **1.0.22**.
 
 - Si ya tienes el juego, cierra la ventana del juego, abre Storm Silver Unlimited y pulsa **ACTUALIZAR**. Se conservan tu partida y la semilla Random.
 - Si todavía no lo tienes, usa el [instalador completo](https://github.com/Litsu98/StormSilver-Unlimited-Updates/releases/download/v1.0.13/StormSilver-Unlimited-Setup-1.0.13.exe) y actualiza desde el launcher al terminar.
+
+En la 1.0.22, Datos y Movimientos usan la ficha panorámica del equipo en combate. Puedes cambiar de Pokémon y volver a la batalla directamente desde el HUD nuevo. La mochila de combate responde a la primera flecha y se cierra con un solo Esc al abrirla con el ratón.
 
 En la 1.0.21, Luchar, Mochila, Pokémon y Huir quedan alineados a la derecha y el cursor responde a la primera flecha. Puedes recorrer las acciones del equipo y elegir solo los ataques aprendidos. También se corrige el parpadeo de los sprites al salir de la mochila.
 
