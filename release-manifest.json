@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.26",
-  "released_at": "2026-12-10T17:00:12Z",
-  "title": "Storm Silver Unlimited 1.0.26",
-  "notes": "Al pulsar Continuar, el juego mantiene la pantalla de carga hasta que puedes seguir jugando. Corregido el parpadeo de la corteza de los árboles al caminar.",
-  "engine_sha256": "a97d74b8b5f1583b9daba4ed3533f3218f3fee6ebeecd9bf5205510b8108991a",
+  "version": "1.0.27",
+  "released_at": "2026-12-10T17:26:06Z",
+  "title": "Storm Silver Unlimited 1.0.27",
+  "notes": "Copia de seguridad al continuar. Salvajes, regalos e intercambios sin legendarios mayores. Entrenadores con BST similar hasta la primera medalla y última evolución desde el nivel 36. Los objetos nuevos y las megapiedras pueden aparecer en el suelo.",
+  "engine_sha256": "758d2f61ee9e6b3cb85c1fa9986e21486e36476b88f73fcb05ea52ebfe92bde2",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.26.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.26.zip",
-    "size": 19528018,
-    "sha256": "eefd3dc8d55a72e0baffb2ff648bff57097e272f035c570faa26bf6c6639ef30"
+    "filename": "StormSilver-Unlimited-Update-1.0.27.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.27.zip",
+    "size": 19632461,
+    "sha256": "d091c9048f4ba0f230321d88021328ddc00c6328fc5334cf200c3a8573be6295"
   }
 }
