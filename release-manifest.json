@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.31",
-  "released_at": "2026-12-10T20:36:25Z",
-  "title": "Storm Silver Unlimited 1.0.31",
-  "notes": "Guardado manual. Continuar abre el último guardado compatible. Los historiales anteriores se conservan como copia de recuperación.",
-  "engine_sha256": "4d0f947b8766a7166b408caff6e83180b9de04b12e8de650d62dd62cf52e5db4",
+  "version": "1.0.32",
+  "released_at": "2026-12-10T20:42:27Z",
+  "title": "Storm Silver Unlimited 1.0.32",
+  "notes": "Si la portada se cierra con el código 0x20474343, el launcher abre directamente el menú de Continuar.",
+  "engine_sha256": "1c67520fd8225001ea30f0122ec41277fcc9fc2f87fc31fe7bc772eb9b1b5df3",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.31.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.31.zip",
-    "size": 28383105,
-    "sha256": "72aad27e93af57fb78ade83a6a14c877f35e440fdb2c91c9acd99b1fa34bea11"
+    "filename": "StormSilver-Unlimited-Update-1.0.32.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.32.zip",
+    "size": 28383312,
+    "sha256": "a09710b846c8e783370f0dcd77ee12de23a08564462d5855afb33fb4d4ba1496"
   }
 }
