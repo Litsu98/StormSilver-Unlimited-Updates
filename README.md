@@ -1,10 +1,8 @@
 # Storm Silver Unlimited
 
-La versión para Windows es **1.0.13**.
+La versión para Windows es **1.0.16**.
 
-- [Instalador completo para jugar por primera vez](https://github.com/Litsu98/StormSilver-Unlimited-Updates/releases/download/v1.0.13/StormSilver-Unlimited-Setup-1.0.13.exe)
-- [Actualizador para una instalación existente](https://github.com/Litsu98/StormSilver-Unlimited-Updates/releases/download/v1.0.13/StormSilver-Unlimited-Upgrade-1.0.13.exe)
+- Si ya tienes el juego, cierra la ventana del juego, abre Storm Silver Unlimited y pulsa **ACTUALIZAR**. Se conservan tu partida y la semilla Random.
+- Si todavía no lo tienes, usa el [instalador completo](https://github.com/Litsu98/StormSilver-Unlimited-Updates/releases/download/v1.0.13/StormSilver-Unlimited-Setup-1.0.13.exe) y actualiza desde el launcher al terminar.
 
-Para actualizar, cierra el juego y el launcher y selecciona la carpeta de instalación en el actualizador. Tu partida y las reglas de tu partida Random se conservan.
-
-El canal automático de los launchers anteriores sigue sirviendo la 1.0.12. La 1.0.13 se instala desde los enlaces de arriba porque actualiza el launcher y el juego juntos.
+La 1.0.16 corrige el cierre al seleccionar ataques y coloca las acciones de combate en el mismo orden que las flechas del teclado. En el mapa, un clic fuera de los controles visibles ya no activa el menú.

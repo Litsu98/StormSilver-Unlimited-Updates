@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.12",
-  "released_at": "2026-12-09T21:30:48Z",
-  "title": "Storm Silver Unlimited · v1.0.12",
-  "notes": "Partida nueva pide confirmación antes de borrar el guardado anterior. Cancelar queda seleccionado por defecto. Si confirmas, la nueva partida se puede guardar.",
-  "engine_sha256": "931ed3f27e63361b964be511fe148ae080b4806991fc99f3fd4cbb01a8a70802",
+  "version": "1.0.16",
+  "released_at": "2026-12-10T10:26:31Z",
+  "title": "Storm Silver Unlimited 1.0.16",
+  "notes": "Corrige el cierre al elegir un ataque, centra las acciones de combate y evita que un clic en el mapa abra menús.",
+  "engine_sha256": "c2608eab0216bb619c843fc58bff96e0bbbb1de4dbb692053817882f467b7f84",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.12.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.12.zip",
-    "sha256": "528f01e8281d6caf322e105aec680d596dca3fe02d31c0a818f00463db18ba4b",
-    "size": 8063458
+    "filename": "StormSilver-Unlimited-Update-1.0.16.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.16.zip",
+    "sha256": "32c2dd0e431732efcf7e9b022312677264370d0fb41a4f56dc6b35c76e79a862",
+    "size": 8373013
   }
 }
