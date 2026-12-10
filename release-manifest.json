@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.23",
-  "released_at": "2026-12-10T14:08:53Z",
-  "title": "Storm Silver Unlimited 1.0.23",
-  "notes": "Continuar recupera automáticamente la posición o el combate al cerrar el juego en este equipo.",
-  "engine_sha256": "e7db5f712a044b88c3bd64d1823a0ae1d555cdfc8feb51d7b35af24a9246b63a",
+  "version": "1.0.24",
+  "released_at": "2026-12-10T15:36:06Z",
+  "title": "Storm Silver Unlimited 1.0.24",
+  "notes": "Movimiento más fluido. La web registra los jefes derrotados y distingue las capturas de las oportunidades agotadas.",
+  "engine_sha256": "a3437618e9f931d09a05ccfdeeace137074c5e0d3405190e42b3a4c76855fb3b",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.23.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.23.zip",
-    "sha256": "4e314646ecaa839cb63f517a1749563a066b0f08873977edf48fc525d2e16626",
-    "size": 20687918
+    "filename": "StormSilver-Unlimited-Update-1.0.24.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.24.zip",
+    "sha256": "f11c411007c9bbb9579148754a112d0d2ae1fbef73ef9a544dfeed1bfa5cfcd2",
+    "size": 20706271
   }
 }
