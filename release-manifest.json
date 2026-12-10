@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.30",
-  "released_at": "2026-12-10T20:06:56Z",
-  "title": "Storm Silver Unlimited 1.0.30",
-  "notes": "Corrección de cierres en Windows al gestionar memoria. Carteles centrados y reparación del motor para autoguardados de la 1.0.29.",
-  "engine_sha256": "829086ea477268751f247197b671fcb7fbc7216f1af644c8009505212fccf499",
+  "version": "1.0.31",
+  "released_at": "2026-12-10T20:36:25Z",
+  "title": "Storm Silver Unlimited 1.0.31",
+  "notes": "Guardado manual. Continuar abre el último guardado compatible. Los historiales anteriores se conservan como copia de recuperación.",
+  "engine_sha256": "4d0f947b8766a7166b408caff6e83180b9de04b12e8de650d62dd62cf52e5db4",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.30.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.30.zip",
-    "size": 28345475,
-    "sha256": "44494b3de7c66f94008f7ee751b672075bfa73a5ea81e9cc6890ba9e49a6a5a4"
+    "filename": "StormSilver-Unlimited-Update-1.0.31.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.31.zip",
+    "size": 28383105,
+    "sha256": "72aad27e93af57fb78ade83a6a14c877f35e440fdb2c91c9acd99b1fa34bea11"
   }
 }
