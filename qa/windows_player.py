@@ -19,7 +19,11 @@ work.mkdir()
 install = work / "Storm Silver"
 driver = sys.argv[1]
 manifest = json.loads(Path("release-manifest.json").read_bytes())
-raw = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{os.environ['GITHUB_SHA']}"
+installer_versions = {
+    "016fb4cfdaf6805e56716fe5babb4b1800fb624eedb6e00db9a29b1e39c97d13": "1.0.25",
+    "daed78845572132c4a6f874245926810ad8d1fccb266d1053ec517349d13a425": "1.0.35",
+}
+native_sha256 = "63c4e6a1c4a8ab18924b63ed00e8259419b17ff0841a94704912d4aa9a3acc9b"
 
 def download(url, dest, expected):
     for attempt in range(3):
@@ -33,7 +37,9 @@ def download(url, dest, expected):
                 raise
             time.sleep(3)
     with dest.open("rb") as f:
-        assert hashlib.file_digest(f, "sha256").hexdigest() == expected, dest.name
+        digest = hashlib.file_digest(f, "sha256").hexdigest()
+    assert digest in expected, (dest.name, digest)
+    return digest
 
 def module(archive, name):
     result = types.ModuleType(name)
@@ -44,23 +50,22 @@ def module(archive, name):
 
 print(platform.platform(), os.environ.get("ImageVersion"), driver, flush=True)
 setup = work / "setup.exe"
-download("https://navioaleix.pro/stormsilver-auth/downloads/StormSilver-Unlimited-Setup.exe", setup,
-         "016fb4cfdaf6805e56716fe5babb4b1800fb624eedb6e00db9a29b1e39c97d13")
+setup_digest = download("https://navioaleix.pro/stormsilver-auth/downloads/StormSilver-Unlimited-Setup.exe", setup,
+         installer_versions)
 subprocess.run([setup, "/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART", "/SP-", "/NOICONS",
                 "/TASKS=", "/DIR=" + str(install)], check=True, timeout=600)
 archive = CArchiveReader(str(install / "StormSilverUnlimited.exe"))
 updater = module(archive, "updater")
 old = updater.load_local_version(install)["version"]
+assert old == installer_versions[setup_digest], (old, setup_digest)
+print("Verified public installer", setup_digest, old, flush=True)
 public = updater.fetch_latest_release(install)
+assert public.version == manifest["version"], public.version
 assert updater.is_newer(public.version, old) or public.version == old
 if public.version != old:
     updater.apply_update(install, install/"tools", public, None)
 print("Public installer / launcher channel", old, public.version, flush=True)
 version = manifest["version"]
-if updater.is_newer(version, public.version):
-    pinned = dict(manifest, package=dict(manifest["package"], url=raw+"/"+manifest["package"]["filename"]))
-    candidate = updater._parse_manifest(json.dumps(pinned).encode(), raw+"/release-manifest.json")
-    updater.apply_update(install, install/"tools", candidate, None)
 assert updater.load_local_version(install)["version"] == version
 player = work / "Entrenadora Núñez 山田"
 player.mkdir()
@@ -71,9 +76,13 @@ meta.mkdir()
 module(archive, "full_randomizer")._prepare_account_seed(install, meta, seed, "ace1de230000cafe", None)
 assert (seed / "rules.bin").stat().st_size > 100_000
 engine = install / "bin/tournament-engine.exe"
+with engine.open("rb") as native_file:
+    installed_digest = hashlib.file_digest(native_file, "sha256").hexdigest()
+assert installed_digest == native_sha256, installed_digest
+print("Verified public native engine", installed_digest, flush=True)
 mesa = work / "mesa.7z"
 download("https://github.com/pal1000/mesa-dist-win/releases/download/26.3.1/mesa3d-26.3.1-release-msvc.7z",
-         mesa, "64e84cf13d67dd354640bf443ed0445e6a83afd06a5729f0750b3744d633b3f1")
+         mesa, {"64e84cf13d67dd354640bf443ed0445e6a83afd06a5729f0750b3744d633b3f1"})
 seven_zip = shutil.which("7z") or str(Path(os.environ["ProgramFiles"]) / "7-Zip/7z.exe")
 subprocess.run([seven_zip, "x", "-y", str(mesa), "x64/opengl32.dll", "x64/libgallium_wgl.dll", "x64/dxil.dll"],
                cwd=work, check=True, timeout=120)
