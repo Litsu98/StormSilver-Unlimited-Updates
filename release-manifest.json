@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.34",
-  "released_at": "2026-12-10T21:33:41Z",
-  "title": "Storm Silver Unlimited 1.0.34",
-  "notes": "Corrige las conversaciones que podían quedarse sin texto al iniciarse en Windows.",
-  "engine_sha256": "6b80d686014965c8c1c2a93c7a5a2545b3c4d49bd0870f0edc1099a4357e66ae",
+  "version": "1.0.35",
+  "released_at": "2026-12-12T09:55:07Z",
+  "title": "Storm Silver Unlimited 1.0.35",
+  "notes": "Mejora la compatibilidad con gráficos OpenGL sobre Direct3D 12 y permite iniciar sin audio. El launcher explica cuándo falta OpenGL 3.3.",
+  "engine_sha256": "4f97a4ac0daae667b9430ac8317a39abf5b5470ba498896495ec340042b6526f",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.34.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.34.zip",
-    "size": 28385628,
-    "sha256": "f27aa9d27b6d7a545e5f4782cacdf06814e479b208b9054fd671e2c62a82e37e"
+    "filename": "StormSilver-Unlimited-Update-1.0.35.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.35.zip",
+    "size": 28386887,
+    "sha256": "ccce7a45a5f5ccc311616700ebb455ce546e5a66a50d9089ae7b37c9c962e864"
   }
 }
