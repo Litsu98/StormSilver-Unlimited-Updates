@@ -74,7 +74,8 @@ engine = install / "bin/tournament-engine.exe"
 mesa = work / "mesa.7z"
 download("https://github.com/pal1000/mesa-dist-win/releases/download/26.3.1/mesa3d-26.3.1-release-msvc.7z",
          mesa, "64e84cf13d67dd354640bf443ed0445e6a83afd06a5729f0750b3744d633b3f1")
-subprocess.run(["tar", "-xf", str(mesa), "x64/opengl32.dll", "x64/libgallium_wgl.dll", "x64/dxil.dll"],
+seven_zip = shutil.which("7z") or str(Path(os.environ["ProgramFiles"]) / "7-Zip/7z.exe")
+subprocess.run([seven_zip, "x", "-y", str(mesa), "x64/opengl32.dll", "x64/libgallium_wgl.dll", "x64/dxil.dll"],
                cwd=work, check=True, timeout=120)
 env = dict(os.environ, APPDATA=str(player), LOCALAPPDATA=str(player), SDL_VIDEO_DRIVER="windows")
 settings = dict(UI="rml", RENDERER="native", NATIVE_THREAD=0, NATIVE_3D_CONTEXT="caller", RENDER2D="gpu",
@@ -96,8 +97,7 @@ def game(label, overrides):
         if any(s in line for s in ("graphics adapter", "pc: GL ", "is required", "init failed", "pc oak:", "offline audio clock", "vblank limit", "compatibility, CPU raster")):
             print(label, line, flush=True)
     return result.returncode, lines
-code, text = game("system", {"SOULSILVER_FRAMES":"90", "SDL_AUDIO_DRIVER":"dummy"})
-assert code == 0 and "vblank limit 90" in text or (code == 1 and "OpenGL 3.3 is required" in text), text[-1600:]
+system_code, system_text = game("system", {"SOULSILVER_FRAMES":"90", "SDL_AUDIO_DRIVER":"dummy"})
 pics = work/"pictures"
 pics.mkdir()
 software = dict(SDL_OPENGL_LIBRARY=str(work/"x64/opengl32.dll"), PATH=str(work/"x64")+os.pathsep+env["PATH"],
@@ -110,6 +110,7 @@ expected = "llvmpipe" if driver == "llvmpipe" else "D3D12 (Microsoft"
 assert any("graphics adapter" in line and expected in line for line in text.splitlines())
 frames=sorted(pics.glob("*.ppm"))
 assert len(frames)==2
+ink_counts=[]
 for f in frames:
     with f.open("rb") as src:
         assert src.readline().strip()==b"P6"
@@ -117,19 +118,33 @@ for f in frames:
         assert src.readline().strip()==b"255"
         pixels=src.read()
         assert len(pixels)==3*w*h and len(set(pixels[::97]))>60, f.name
+        # Inside Oak's light dialogue panel, away from its frame and cursor.
+        box=b"".join(pixels[3*(y*w+11*w//100):3*(y*w+60*w//100)] for y in range(785*h//1000,89*h//100))
+        ink=sum(max(box[i:i+3])<120 for i in range(0,len(box),3))
+        light=sum(min(box[i:i+3])>185 for i in range(0,len(box),3))
+        assert ink>=12 and light>0.8*len(box)/3, (f.name,ink,light)
+        ink_counts.append(ink)
+assert ink_counts[1]>ink_counts[0]*1.35, ink_counts
+print("Visible Spanish dialogue ink, pages 1 and 2", ink_counts, flush=True)
 supervisor=types.ModuleType("audit_supervisor")
 supervisor.__file__=str(install/"bin/pokesoulsilver.exe")
 # Reading only this dependency-free function avoids starting account or network services.
 script=marshal.loads(CArchiveReader(supervisor.__file__).extract("tournament_launcher"))
 checked=next(c for c in script.co_consts if isinstance(c, types.CodeType) and c.co_name=="checked_exit")
 checked_exit=types.FunctionType(checked,{"Path":Path})
+def require_driver_explanation(code, text):
+    assert code==1 and "OpenGL 3.3 is required" in text, text[-1800:]
+    (work/"ultimo-fallo.log").write_text("Storm Silver | menu | 0x00000001\n"+text,encoding="utf-8")
+    try:
+        checked_exit(code,work)
+    except RuntimeError as err:
+        assert "OpenGL 3.3" in str(err)
+    else:
+        raise AssertionError("Missing graphics capability was not reported")
 code,text=game("no-gl",dict(SDL_AUDIO_DRIVER="dummy",SOULSILVER_FRONTEND_NOGL="1",SOULSILVER_FRAMES="90"))
-assert code==1 and "OpenGL 3.3 is required" in text
-(work/"ultimo-fallo.log").write_text("Storm Silver | menu | 0x00000001\n"+text,encoding="utf-8")
-try:
-    checked_exit(code,work)
-except RuntimeError as err:
-    assert "OpenGL 3.3" in str(err)
+require_driver_explanation(code, text)
+if system_code:
+    require_driver_explanation(system_code, system_text)
 else:
-    raise AssertionError("Missing graphics capability was not reported")
+    assert "vblank limit 90" in system_text
 print("PASS",version,platform.release(),driver,"new randomized profile, rendered opening, missing audio and OpenGL diagnosis")
