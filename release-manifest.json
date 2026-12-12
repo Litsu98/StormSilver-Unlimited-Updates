@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.37",
-  "released_at": "2026-12-12T15:04:55Z",
-  "title": "Storm Silver Unlimited 1.0.37",
-  "notes": "F9 abre el cementerio en el mapa y las estadísticas en combate. Mejoras en los mandos, el volumen de música y efectos, las transiciones, las animaciones del equipo y del PC, el clima y la iluminación exterior.",
+  "version": "1.0.38",
+  "released_at": "2026-12-12T15:21:36Z",
+  "title": "Storm Silver Unlimited 1.0.38",
+  "notes": "Presentaciones especiales para líderes y rivales. Luz nocturna en las ventanas, luciérnagas y brisa en la vegetación. Optimizaciones de los menús, la interfaz de combate y el indicador de velocidad.",
   "engine_sha256": "4f97a4ac0daae667b9430ac8317a39abf5b5470ba498896495ec340042b6526f",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.37.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.37.zip",
-    "size": 28524317,
-    "sha256": "25234edb7b79600af7dd760a5cf938fbba539475409600eb9771fcc81f60d52d"
+    "filename": "StormSilver-Unlimited-Update-1.0.38.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.38.zip",
+    "size": 28530648,
+    "sha256": "a05181eca71f7d41b13d091b3b14d47aee5cf9d8d271f160bf59e5ebd537ba50"
   }
 }
