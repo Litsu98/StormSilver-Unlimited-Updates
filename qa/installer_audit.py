@@ -1,5 +1,6 @@
 """Build a standalone candidate; run real installer/uninstaller only on an ephemeral runner."""
 import hashlib
+import datetime
 import json
 import os
 from pathlib import Path
@@ -9,14 +10,15 @@ import sys
 import time
 import types
 import urllib.request
+import zipfile
 
 HERE = Path(__file__).resolve().parent
 TEMPLATE = HERE / "installer/StormSilverUnlimited.iss"
 SETUP_URL = "https://navioaleix.pro/stormsilver-auth/downloads/StormSilver-Unlimited-Setup.exe"
 SETUP_SHA = "016fb4cfdaf6805e56716fe5babb4b1800fb624eedb6e00db9a29b1e39c97d13"
-PATCH_SHA = "8f33f59474ca183d0915e79f464bb2fed179ae88f737340a8766c10a36ae1608"
-NATIVE_SHA = "edc8c5b381ffa2fca0e87c1661e209fe6c0bca94ff4c555aba3e0c64cf93af1d"
-QA_URL = "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/eecfbf32a65a1c7d9a0ab8c9f7e112d83f0e1122"
+PATCH_SHA = "ccce7a45a5f5ccc311616700ebb455ce546e5a66a50d9089ae7b37c9c962e864"
+NATIVE_SHA = "63c4e6a1c4a8ab18924b63ed00e8259419b17ff0841a94704912d4aa9a3acc9b"
+QA_URL = "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/c590136386358a413fb257b047c372f2c091ac7f"
 VERSION = "1.0.35"
 
 
@@ -63,7 +65,7 @@ def build(work, base, manifest, archive):
     for folder in ("bin", "ui", "data"):
         shutil.copytree(base/folder, stage/folder, copy_function=os.link)
     for name in ("StormSilverUnlimited.exe", "StormSilver-Unlimited-Launcher.exe", "launcher-config.json", "version.json"):
-        shutil.copyfile(base/name, stage/name)
+        shutil.copy2(base/name, stage/name)
     assert json.loads((stage/"version.json").read_bytes())["version"] in ("1.0.25","1.0.34")
     meta = json.loads(manifest.read_bytes())
     assert meta["version"] == VERSION and meta["package"]["sha256"] == digest(archive) == PATCH_SHA
@@ -77,9 +79,36 @@ def build(work, base, manifest, archive):
     mod.apply_update(stage, stage/"tools", release, None)
     assert digest(stage/"bin/tournament-engine.exe") == NATIVE_SHA
     assert digest(stage/"bin/pokesoulsilver.exe") == meta["engine_sha256"]
+    # Inno stores source timestamps. Give generated files the release time.
+    timestamp = datetime.datetime.fromisoformat(meta["released_at"]).timestamp()
+    os.utime(stage/"version.json", (timestamp, timestamp))
+    with zipfile.ZipFile(archive) as patch:
+        for item in patch.infolist():
+            if not item.is_dir():
+                with patch.open(item) as payload:
+                    assert digest(stage/item.filename) == hashlib.file_digest(payload, "sha256").hexdigest()
+                os.utime(stage/item.filename, (timestamp, timestamp))
     assert {p.name for p in stage.iterdir()} == {"bin", "data", "ui", "StormSilverUnlimited.exe",
         "StormSilver-Unlimited-Launcher.exe", "launcher-config.json", "version.json"}
     return compile_installer(stage, work/"candidate")
+
+
+def verify_installed_payload(stage, root):
+    """Compare every packaged player's file with its reinstalled bytes."""
+    manifest_hash = hashlib.sha256()
+    seen = 0
+    for source in sorted(stage.rglob("*")):
+        if not source.is_file():
+            continue
+        rel = source.relative_to(stage)
+        expected = digest(source)
+        actual = root / rel
+        assert actual.is_file() and actual.stat().st_size == source.stat().st_size, rel
+        assert digest(actual) == expected, rel
+        manifest_hash.update(rel.as_posix().encode("utf-8") + b"\0" + bytes.fromhex(expected))
+        seen += 1
+    assert seen > 60000, seen
+    return {"files_compared": seen, "file_tree_sha256": manifest_hash.hexdigest()}
 
 
 def do_install(exe, root):
@@ -151,6 +180,9 @@ def hosted(small):
     if not small:
         assert json.loads((root/"version.json").read_bytes())['version']==VERSION
         assert digest(root/"bin/tournament-engine.exe")==NATIVE_SHA
+        receipt = json.loads((work/"verified.json").read_bytes())
+        receipt.update(verify_installed_payload(work/"payload", root))
+        (work/"verified.json").write_text(json.dumps(receipt, indent=2))
     print((work/"verified.json").read_text(), flush=True)
 
 
