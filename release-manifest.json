@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.35",
-  "released_at": "2026-12-12T09:55:07Z",
-  "title": "Storm Silver Unlimited 1.0.35",
-  "notes": "Mejora la compatibilidad con gráficos OpenGL sobre Direct3D 12 y permite iniciar sin audio. El launcher explica cuándo falta OpenGL 3.3.",
+  "version": "1.0.36",
+  "released_at": "2026-12-12T12:17:10Z",
+  "title": "Storm Silver Unlimited 1.0.36",
+  "notes": "Nuevos menús de exploración, equipo, mochila y PC. Cámara estable al entrar en combate y elegir acciones. Mejoras en la salida de la Poké Ball, las subidas de estadísticas y la recuperación de PS.",
   "engine_sha256": "4f97a4ac0daae667b9430ac8317a39abf5b5470ba498896495ec340042b6526f",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.35.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.35.zip",
-    "size": 28386887,
-    "sha256": "ccce7a45a5f5ccc311616700ebb455ce546e5a66a50d9089ae7b37c9c962e864"
+    "filename": "StormSilver-Unlimited-Update-1.0.36.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.36.zip",
+    "size": 28493406,
+    "sha256": "c98416e9788961d02b363ec5e5d5b7ed6f85a2db3f8c2a4c26b254b55099705a"
   }
 }
