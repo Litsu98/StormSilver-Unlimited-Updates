@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.39",
-  "released_at": "2026-12-14T14:46:18Z",
-  "title": "Storm Silver Unlimited 1.0.39",
-  "notes": "Autoguardado en zonas seguras y recuperación de combates interrumpidos. Al volver se conservan el encuentro, las decisiones y el daño. La recuperación puede tardar según la duración de la sesión.",
+  "version": "1.0.40",
+  "released_at": "2026-12-15T21:37:26Z",
+  "title": "Storm Silver Unlimited 1.0.40",
+  "notes": "Menús unificados dentro y fuera del combate. Nueva presentación del equipo, la mochila, las cajas del PC, las tiendas y las opciones de aprendizaje de movimientos.",
   "engine_sha256": "90925ed528a25311452a2906d23ef4716ecfc5164de6206f534c39e2ba531ff2",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.39.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.39.zip",
-    "size": 28297916,
-    "sha256": "f3b7149c24fd9f54e52ee35b54abc1906ceee388c948ac6421f926cc8a044e8d"
+    "filename": "StormSilver-Unlimited-Update-1.0.40.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.40.zip",
+    "size": 28363045,
+    "sha256": "b81b9dccb219c788d3122555c21b09891cd51ab55c40f1f1d7778900bdc3ca3f"
   }
 }
