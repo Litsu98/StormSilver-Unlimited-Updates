@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.40",
-  "released_at": "2026-12-15T21:37:26Z",
-  "title": "Storm Silver Unlimited 1.0.40",
-  "notes": "Menús unificados dentro y fuera del combate. Nueva presentación del equipo, la mochila, las cajas del PC, las tiendas y las opciones de aprendizaje de movimientos.",
-  "engine_sha256": "90925ed528a25311452a2906d23ef4716ecfc5164de6206f534c39e2ba531ff2",
+  "version": "1.0.41",
+  "released_at": "2026-12-18T13:47:36Z",
+  "title": "Storm Silver Unlimited 1.0.41",
+  "notes": "Mejoras del mapa compartido, la reconexi?n y las invitaciones. La historia sigue siendo individual. La conexi?n autom?tica requiere la actualizaci?n del servidor. Hasta entonces, evita los duelos e intercambios en l?nea porque pueden interrumpirse.",
+  "engine_sha256": "f98393b16a05d81cd9366659c269dba93096d3504ba234a917bf79675a871f19",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.40.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.40.zip",
-    "size": 28363045,
-    "sha256": "b81b9dccb219c788d3122555c21b09891cd51ab55c40f1f1d7778900bdc3ca3f"
+    "filename": "StormSilver-Unlimited-Update-1.0.41.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.41.zip",
+    "size": 44044104,
+    "sha256": "ab3797e02d2a5e3fd3cfd4d7f213e150963aa604e29410280e87ee3758952e83"
   }
 }
