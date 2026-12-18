@@ -3,7 +3,7 @@
   "version": "1.0.41",
   "released_at": "2026-12-18T13:47:36Z",
   "title": "Storm Silver Unlimited 1.0.41",
-  "notes": "Mejoras del mapa compartido, la reconexi?n y las invitaciones. La historia sigue siendo individual. La conexi?n autom?tica requiere la actualizaci?n del servidor. Hasta entonces, evita los duelos e intercambios en l?nea porque pueden interrumpirse.",
+  "notes": "El mapa compartido ya está activo. Inicia sesión y pulsa Jugar. Acércate a otro entrenador y pulsa A para retarlo a un combate o intercambiar Pokémon. Tu historia y tus diálogos siguen siendo individuales.",
   "engine_sha256": "f98393b16a05d81cd9366659c269dba93096d3504ba234a917bf79675a871f19",
   "package": {
     "filename": "StormSilver-Unlimited-Update-1.0.41.zip",
