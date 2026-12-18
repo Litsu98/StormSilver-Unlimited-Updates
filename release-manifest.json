@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.42",
-  "released_at": "2026-12-18T18:15:12Z",
-  "title": "Storm Silver Unlimited 1.0.42",
-  "notes": "Bosque de Ceres en cooperativo por Internet. Iniciad sesión, reuníos en Pueblo Caoba y pulsad A ante el portal. Usaréis vuestros equipos y las bajas cuentan con el Nuzlocke activo. El progreso se guarda por pareja y los fragmentos se acumulan sin canje.",
-  "engine_sha256": "c21fb5ecacf14da4da909cc5c5da88a444d38aa95446ae975af25a828304bd94",
+  "version": "1.0.43",
+  "released_at": "2026-12-18T19:11:28Z",
+  "title": "Storm Silver Unlimited 1.0.43",
+  "notes": "Velocidad normal en todo el juego, incluso sin conexión. Se han retirado los atajos y las opciones de cámara rápida. Para jugar al Bosque de Ceres en pareja, reuníos en Pueblo Caoba y pulsad A ante el portal.",
+  "engine_sha256": "2751c93cbbd3efe117dc6dc5ee6b092dee0f6271bc6fabceb7db0cab10fa52d0",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.42.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.42.zip",
-    "size": 72610353,
-    "sha256": "ed0babb9d85b56fa97173809c48cabe1d82bbf7baee24c833ebd69c909e30b72"
+    "filename": "StormSilver-Unlimited-Update-1.0.43.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.43.zip",
+    "size": 72609753,
+    "sha256": "a7d9d807b0bcb06a87b28be5ca45e88ec6fe8f00749642d7d73171c7de5ba137"
   }
 }
