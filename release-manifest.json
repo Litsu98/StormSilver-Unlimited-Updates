@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.43",
-  "released_at": "2026-12-18T19:11:28Z",
-  "title": "Storm Silver Unlimited 1.0.43",
-  "notes": "Velocidad normal en todo el juego, incluso sin conexión. Se han retirado los atajos y las opciones de cámara rápida. Para jugar al Bosque de Ceres en pareja, reuníos en Pueblo Caoba y pulsad A ante el portal.",
-  "engine_sha256": "2751c93cbbd3efe117dc6dc5ee6b092dee0f6271bc6fabceb7db0cab10fa52d0",
+  "version": "1.0.44",
+  "released_at": "2026-12-21T21:57:26Z",
+  "title": "Storm Silver Unlimited 1.0.44",
+  "notes": "Se abre la Cueva de las Mareas de Venus. Actualizad los dos juegos y pulsad A ante el portal de Ciudad Trigal. Compartid pistas, reunid las dos perlas y derrotad a los tres dominantes para desafiar a Venus. Si se corta la conexión, reuníos en el portal con el mismo compañero. Se conservan los objetivos completados y las bajas del equipo.",
+  "engine_sha256": "494d0e60c509b481f9824aa52692868139a5de66dc51d487bb2e5e6dc6797374",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.43.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.43.zip",
-    "size": 72609753,
-    "sha256": "a7d9d807b0bcb06a87b28be5ca45e88ec6fe8f00749642d7d73171c7de5ba137"
+    "filename": "StormSilver-Unlimited-Update-1.0.44.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.44.zip",
+    "size": 76570972,
+    "sha256": "715c835a72d6b54d0be2de09c82940113e51a67d2d767a70ab9cd4bb4e755812"
   }
 }
