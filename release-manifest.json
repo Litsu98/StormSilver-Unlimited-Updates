@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.44",
-  "released_at": "2026-12-21T21:57:26Z",
-  "title": "Storm Silver Unlimited 1.0.44",
-  "notes": "Se abre la Cueva de las Mareas de Venus. Actualizad los dos juegos y pulsad A ante el portal de Ciudad Trigal. Compartid pistas, reunid las dos perlas y derrotad a los tres dominantes para desafiar a Venus. Si se corta la conexión, reuníos en el portal con el mismo compañero. Se conservan los objetivos completados y las bajas del equipo.",
+  "version": "1.0.45",
+  "released_at": "2026-12-22T00:33:47Z",
+  "title": "Storm Silver Unlimited 1.0.45",
+  "notes": "Se abre el Bastión de Saturno en la Meseta Añil. Actualizad ambos juegos y pulsad A ante el portal. Derrotad al centinela, alternad el control de las vagonetas para encender las tres forjas y conseguid las tres llaves. Completad los cofres y desafíos opcionales antes de enfrentaros a Saturno para ganar hasta 907 fragmentos por jugador. Si se corta la conexión, volved al portal con el mismo compañero.",
   "engine_sha256": "494d0e60c509b481f9824aa52692868139a5de66dc51d487bb2e5e6dc6797374",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.44.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.44.zip",
-    "size": 76570972,
-    "sha256": "715c835a72d6b54d0be2de09c82940113e51a67d2d767a70ab9cd4bb4e755812"
+    "filename": "StormSilver-Unlimited-Update-1.0.45.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.45.zip",
+    "size": 78987318,
+    "sha256": "70ce36e5f2d6a24a5009f9994f7f9d0816cde054aa107ed633e1d1f06b3405a1"
   }
 }
