@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.46",
-  "released_at": "2026-12-22T13:05:38Z",
-  "title": "Storm Silver Unlimited 1.0.46",
-  "notes": "Helio os espera en el Mundo Distorsión. Tras superar la Liga, reuníos en el Monte Plateado con tres Pokémon aptos cada uno. Entrad juntos, intercambiad pistas con Y para cerrar las tres grietas y derrotad a los tres dominantes. Completad los encuentros y cofres opcionales antes de retar a Helio para conseguir hasta 1.311 fragmentos por jugador. Si se corta la conexión, volved al portal con el mismo compañero.",
-  "engine_sha256": "494d0e60c509b481f9824aa52692868139a5de66dc51d487bb2e5e6dc6797374",
+  "version": "1.0.47",
+  "released_at": "2026-12-22T19:37:14Z",
+  "title": "Storm Silver Unlimited 1.0.47",
+  "notes": "Recuperación de partidas tras un corte, bajas y reconexión en las cuatro mazmorras. Límites semanales y capturas corregidos. La web distingue medallas, victorias y rutas usadas. Fundidos de menú estables. Para actualizar también el launcher antiguo, cierra el juego y ejecuta el instalador 1.0.47 en tu carpeta habitual sin desinstalar.",
+  "engine_sha256": "c3bf9226ac142695d9b1ff3be84039cad672493091806ed2d5ff151cf83a5af2",
   "package": {
-    "filename": "StormSilver-Unlimited-Update-1.0.46.zip",
-    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.46.zip",
-    "size": 81437429,
-    "sha256": "4d77ddd81546787729b46e74fb7a2a84c7db819a4a321e4b9182f33b5d6ba95b"
+    "filename": "StormSilver-Unlimited-Update-1.0.47.zip",
+    "url": "https://raw.githubusercontent.com/Litsu98/StormSilver-Unlimited-Updates/updates/StormSilver-Unlimited-Update-1.0.47.zip",
+    "size": 81869069,
+    "sha256": "17ac3088b8967afd57af56b762b4dae75cf8cd92071b4dd5038f0fc4d1aaadcb"
   }
 }
